@@ -40,6 +40,7 @@ Un mismo firmware sirve para todos los modelos: identifica automáticamente la v
 |-------|:------:|:--------:|-------|
 | **Della 048-MS** | ✅ | ✅ | Unidad de referencia, completamente verificada |
 | **Della Motto JA 12K** (`12K1VRH-20S-JA`) | ✅ | ✅ | Utiliza el mismo protocolo AUX que el 048-MS (trama de estado de 35 bytes). Confirmado mediante capturas en reposo y durante refrigeración activa ([#11](https://github.com/adamgranted/esphome-della-ac/issues/11)) |
+| **Della Motto Series 9100 BTU** (`9K2VRH-19S-JA`) | ✅ | ✅ | Utiliza el mismo protocolo AUX que el 048-MS (trama de estado de 35 bytes). Un usuario de la comunidad confirmó la telemetría, el modo calefacción y un comando SET con lectura de confirmación |
 | **Della Serena Series 18K** (`18K2VR-22S-M-I+O`) | ✅ | ✅ | Un usuario de la comunidad confirmó su funcionamiento ([informe en la comunidad de Home Assistant](https://community.home-assistant.io/t/della-ac-integration/756819/16)) |
 
 Es muy probable que funcionen otros modelos Della fabricados por AUX. Si el suyo no figura en la lista, abra una incidencia e incluya una captura del registro con `verbose` activado; normalmente se puede añadir con una o dos líneas de código.
